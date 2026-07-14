@@ -1,5 +1,5 @@
 ---
-import { siteConfig } from "../config";
+import { siteConfig, emailHref } from "../config";
 ---
 
 <div
@@ -151,14 +151,16 @@ import { siteConfig } from "../config";
     </div>
   </div>
   <div
-    class="absolute bottom-0 left-0 right-0 p-8 sm:p-12 md:p-24 flex gap-x-4 sm:gap-x-6 md:gap-x-8 text-gray-700 animate-fade-in animation-delay-600"
+    class="absolute bottom-0 left-0 right-0 z-10 p-8 sm:p-12 md:p-24 flex gap-x-4 sm:gap-x-6 md:gap-x-8 text-gray-700 animate-fade-in animation-delay-600"
   >
     {
       siteConfig.social?.email && (
         <a
-          href={`mailto:${siteConfig.social.email}`}
+          href={emailHref}
+          target="_blank"
+          rel="noopener noreferrer"
           aria-label="Email"
-          class="transition-colors duration-300 hover:text-[var(--accent-color)]"
+          class="social-icon transition-colors duration-300 hover:text-[var(--accent-color)]"
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -180,13 +182,13 @@ import { siteConfig } from "../config";
       )
     }
     {
-      siteConfig.social?.linkedin && (
+      siteConfig.social?.linkedin && siteConfig.socialVisibility?.linkedin && (
         <a
           href={siteConfig.social.linkedin}
           target="_blank"
           rel="noopener noreferrer"
           aria-label="LinkedIn"
-          class="transition-colors duration-300 hover:text-[var(--accent-color)]"
+          class="social-icon transition-colors duration-300 hover:text-[var(--accent-color)]"
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -213,13 +215,13 @@ import { siteConfig } from "../config";
       )
     }
     {
-      siteConfig.social?.twitter && (
+      siteConfig.social?.twitter && siteConfig.socialVisibility?.twitter && (
         <a
           href={siteConfig.social.twitter}
           target="_blank"
           rel="noopener noreferrer"
           aria-label="Twitter"
-          class="transition-colors duration-300 hover:text-[var(--accent-color)]"
+          class="social-icon transition-colors duration-300 hover:text-[var(--accent-color)]"
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"
@@ -249,7 +251,7 @@ import { siteConfig } from "../config";
           target="_blank"
           rel="noopener noreferrer"
           aria-label="GitHub"
-          class="transition-colors duration-300 hover:text-[var(--accent-color)]"
+          class="social-icon transition-colors duration-300 hover:text-[var(--accent-color)]"
         >
           <svg
             xmlns="http://www.w3.org/2000/svg"

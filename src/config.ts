@@ -1,92 +1,68 @@
 export const siteConfig = {
-  name: "Ryan Fitzgerald",
-  title: "Senior Software Engineer",
-  description: "Portfolio website of Ryan Fitzgerald",
+  name: "Dhruv Madduri",
+  title: "Rising Freshman at Bridgewater Raritan High School",
+  description: "Portfolio website of Dhruv Madduri",
   accentColor: "#1d4ed8",
   social: {
-    email: "your-email@example.com",
+    email: "madduri2040@gmail.com",
     linkedin: "https://linkedin.com/in/yourprofile",
-    twitter: "https://x.com/rfitzio",
-    github: "https://github.com/RyanFitzgerald",
+    twitter: "https://x.com/dhruvmadduri",
+    github: "https://github.com/madduri2040-droid",
+  },
+  socialVisibility: {
+    linkedin: false,
+    twitter: false,
   },
   aboutMe:
-    "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Rem quos asperiores nihil consequatur tempore cupiditate architecto natus commodi corrupti quas quasi facere est, dignissimos odit nam veniam sapiente ut, vitae eligendi ipsum dolor, nostrum ullam impedit! Corrupti ratione mollitia temporibus necessitatibus, consectetur reiciendis recusandae id, dolorum quaerat, vero pariatur. Ratione!",
-  skills: ["Javascript", "React", "Node.js", "Python", "AWS", "Docker"],
+    "My name is Dhruv Madduri and I am a rising freshman going to Bridgewater Raritan High School. I love to code and bring a project that I've only thought about to life. When I am not working on a project, you can find me camping, going on a run, or just relaxing watching my favorite shows. This website is where I will be sharing my latest projects and documenting my journey throughout high school and beyond.",
+  skills: ["Python"],
   projects: [
     {
-      name: "AI Dev Roundup Newsletter",
+      name: "Stock Market Predictor",
       description:
-        "One concise email. Five minutes. Every Tuesday. Essential AI news & trends, production-ready libraries, powerful AI tools, and real-world code examples",
-      link: "https://aidevroundup.com/?ref=devportfolio",
+        "Uses a mix of Monte Carlo, Prophet, and LSTM to make the most accurate prediction possible",
+      link: "https://predictify-beta.vercel.app/",
       skills: ["React", "Node.js", "AWS"],
     },
     {
-      name: "Chrome Extension Mastery: Build Full-Stack Extensions with React & Node.js",
+      name: "Snake Game Clone",
       description:
-        "Master the art of building production-ready, full-stack Chrome Extensions using modern web technologies and best practices",
-      link: "https://fullstackextensions.com/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
-    },
-    {
-      name: "ExtensionKit",
-      description:
-        "Kit to jump-start your Chrome extension projects with a variety of battle-tested starter templates & examples",
-      link: "https://extensionkit.io/?ref=devportfolio",
-      skills: ["React", "Node.js", "AWS"],
+        "A simple snake clone using HTML, CSS, and JS files",
+      link: "https://snakegameclone.madduri2040.workers.dev/",
+      skills: ["HTML", "CSS", "JavaScript"],
     },
   ],
   experience: [
     {
-      company: "Tech Company",
-      title: "Senior Software Engineer",
-      dateRange: "Jan 2022 - Present",
+      company: "5-Day Course",
+      title: "Kaggle VibeCoding",
+      dateRange: "",
       bullets: [
-        "Led development of microservices architecture serving 1M+ users",
-        "Reduced API response times by 40% through optimization",
-        "Mentored team of 5 junior developers",
+        "Orchestrated multi-agent architectures utilizing google as its partner",
+        "Accelerated software development lifecycles through spec-driven development and prompt engineering.",
+        "Optimized prompt templates and context window management, improving task accuracy",
+        "Evaluated model traces to implement guardrails against AI hallucination",
       ],
     },
     {
-      company: "Startup Inc",
-      title: "Full Stack Developer",
-      dateRange: "Jun 2020 - Dec 2021",
+      company: "Summer Program 2026",
+      title: "ThinkNeuro Software Engineering",
+      dateRange: "",
       bullets: [
-        "Built and launched MVP product from scratch using React and Node.js",
-        "Implemented CI/CD pipeline reducing deployment time by 60%",
-        "Collaborated with product team to define technical requirements",
-      ],
-    },
-    {
-      company: "Digital Agency",
-      title: "Frontend Developer",
-      dateRange: "Aug 2018 - May 2020",
-      bullets: [
-        "Developed responsive web applications for 20+ clients",
-        "Improved site performance scores by 35% on average",
-        "Introduced modern JavaScript frameworks to legacy codebases",
+        "Learned about git, github, and how they are applied to real world development",
+        "Built personal websites/portfolios that will include organized GitHub Projects",
+        "A team sprint where students gain hands on experience by collaborating on a single project and demonstrating it",
       ],
     },
   ],
   education: [
     {
-      school: "University Name",
-      degree: "Bachelor of Science in Computer Science",
-      dateRange: "2014 - 2018",
-      achievements: [
-        "Graduated Magna Cum Laude with 3.8 GPA",
-        "Dean's List all semesters",
-        "President of Computer Science Club",
-      ],
-    },
-    {
-      school: "Online Platform",
-      degree: "Full Stack Development Certificate",
-      dateRange: "2019",
-      achievements: [
-        "Completed 500+ hours of coursework",
-        "Built 10+ portfolio projects",
-        "Specialized in React and Node.js",
-      ],
+      school: "",
+      degree: "Bridgewater Raritan High School",
+      dateRange: "Starting in September 2026",
+      achievements: ["Starting in September 2026"],
     },
   ],
 };
+
+export const emailHref = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(siteConfig.social.email)}`;
